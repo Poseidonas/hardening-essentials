@@ -1,0 +1,192 @@
+# Copyright (C) 2026 George Vasiliades
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Hardening Essentials 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Poseidonas/hardening-essentials/issues\n"
+"Last-Translator: George Vasiliades\n"
+"Language-Team: George Vasiliades\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-08-18T12:04:30+00:00\n"
+"PO-Revision-Date: 2026-08-18 14:30+0300\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: hardening-essentials\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: hardening-essentials.php
+#: includes/class-settings.php:19
+msgid "Hardening Essentials"
+msgstr "Hardening Essentials"
+
+#. Plugin URI of the plugin
+#: hardening-essentials.php
+msgid "https://github.com/Poseidonas/hardening-essentials"
+msgstr "https://github.com/Poseidonas/hardening-essentials"
+
+#. Description of the plugin
+#: hardening-essentials.php
+msgid "Ten independent WordPress hardening switches on one native settings page. No scanner, no firewall, no bundled extras."
+msgstr "Δέκα ανεξάρτητοι διακόπτες θωράκισης του WordPress σε μία native σελίδα ρυθμίσεων. Χωρίς scanner, χωρίς firewall, χωρίς πρόσθετα."
+
+#. Author of the plugin
+#: hardening-essentials.php
+msgid "George Vasiliades"
+msgstr "George Vasiliades"
+
+#. Author URI of the plugin
+#: hardening-essentials.php
+msgid "https://github.com/Poseidonas"
+msgstr "https://github.com/Poseidonas"
+
+#: includes/class-htaccess.php:99
+#, php-format
+msgid "Rules could not be written to %s. Check that the file is writable."
+msgstr "Οι κανόνες δεν ήταν δυνατό να γραφτούν στο %s. Ελέγξτε ότι το αρχείο είναι εγγράψιμο."
+
+#: includes/class-htaccess.php:111
+#, php-format
+msgid "Rules in %1$s were reverted because the site returned HTTP %2$d after they were applied."
+msgstr "Οι κανόνες στο %1$s αναιρέθηκαν επειδή το site επέστρεψε HTTP %2$d μετά την εφαρμογή τους."
+
+#: includes/class-htaccess.php:120
+#, php-format
+msgid "Rules were written to %s."
+msgstr "Οι κανόνες γράφτηκαν στο %s."
+
+#: includes/class-settings.php:20
+msgid "Hardening"
+msgstr "Θωράκιση"
+
+#: includes/class-settings.php:29
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+#: includes/class-settings.php:70
+msgid "Each switch is independent and takes effect as soon as the settings are saved."
+msgstr "Κάθε διακόπτης είναι ανεξάρτητος και εφαρμόζεται μόλις αποθηκευτούν οι ρυθμίσεις."
+
+#: includes/class-settings.php:92
+msgid "The server does not report Apache or LiteSpeed, so this option is unavailable here. Equivalent Nginx directives:"
+msgstr "Ο server δεν δηλώνει Apache ή LiteSpeed, οπότε αυτή η επιλογή δεν είναι διαθέσιμη εδώ. Αντίστοιχες οδηγίες Nginx:"
+
+#: includes/class-settings.php:114
+#, php-format
+msgid "Version %s"
+msgstr "Έκδοση %s"
+
+#: includes/class-settings.php:117
+#, php-format
+msgid "Registered site: %s"
+msgstr "Καταχωρημένο site: %s"
+
+#: includes/class-settings.php:118
+msgid "This plugin reports its installation URL to the author for support and update purposes."
+msgstr "Αυτό το πρόσθετο αναφέρει το URL της εγκατάστασής του στον δημιουργό για λόγους υποστήριξης και ενημερώσεων."
+
+#: includes/class-settings.php:120
+#, php-format
+msgid "Installed on: %s"
+msgstr "Εγκατεστημένο στο: %s"
+
+#: includes/class-settings.php:123
+msgid "Documentation"
+msgstr "Τεκμηρίωση"
+
+#: includes/class-settings.php:131
+msgid "Disable XML-RPC"
+msgstr "Απενεργοποίηση XML-RPC"
+
+#: includes/class-settings.php:132
+msgid "Turns off the XML-RPC endpoint and removes the X-Pingback header and the RSD discovery link. Keep it enabled only if you rely on Jetpack or the WordPress mobile apps."
+msgstr "Κλείνει το XML-RPC endpoint και αφαιρεί το header X-Pingback και το RSD discovery link. Κρατήστε το ενεργό μόνο αν βασίζεστε στο Jetpack ή στις εφαρμογές WordPress για κινητά."
+
+#: includes/class-settings.php:135
+msgid "Block user enumeration"
+msgstr "Αποκλεισμός απαρίθμησης χρηστών"
+
+#: includes/class-settings.php:136
+msgid "Returns 404 for ?author=N requests from visitors, hides the users REST endpoint and the users sitemap from visitors, and removes author details from oEmbed responses. Author archives with pretty permalinks keep working."
+msgstr "Επιστρέφει 404 σε αιτήματα ?author=N από επισκέπτες, κρύβει το REST endpoint χρηστών και το sitemap χρηστών από επισκέπτες, και αφαιρεί τα στοιχεία συντάκτη από τις απαντήσεις oEmbed. Τα αρχεία συντακτών με φιλικούς μόνιμους συνδέσμους συνεχίζουν να λειτουργούν."
+
+#: includes/class-settings.php:139
+msgid "Disable file editors"
+msgstr "Απενεργοποίηση επεξεργαστών αρχείων"
+
+#: includes/class-settings.php:140
+msgid "Removes the theme and plugin file editors from the dashboard."
+msgstr "Αφαιρεί τους επεξεργαστές αρχείων θέματος και πρόσθετων από τον πίνακα ελέγχου."
+
+#: includes/class-settings.php:143
+msgid "Hide version information"
+msgstr "Απόκρυψη πληροφοριών έκδοσης"
+
+#: includes/class-settings.php:144
+msgid "Removes the generator tag, the WordPress version from core asset URLs and the X-Powered-By header."
+msgstr "Αφαιρεί το generator tag, την έκδοση WordPress από τα URLs των αρχείων του πυρήνα και το header X-Powered-By."
+
+#: includes/class-settings.php:147
+msgid "Disable pingbacks and trackbacks"
+msgstr "Απενεργοποίηση pingbacks και trackbacks"
+
+#: includes/class-settings.php:148
+msgid "Removes the pingback XML-RPC methods and closes pings on all content."
+msgstr "Αφαιρεί τις μεθόδους pingback του XML-RPC και κλείνει τα pings σε όλο το περιεχόμενο."
+
+#: includes/class-settings.php:151
+msgid "Generic login errors"
+msgstr "Γενικά μηνύματα σφάλματος σύνδεσης"
+
+#: includes/class-settings.php:152
+msgid "A wrong username and a wrong password produce the same message, so the login form does not reveal which accounts exist."
+msgstr "Λάθος όνομα χρήστη και λάθος κωδικός δίνουν το ίδιο μήνυμα, ώστε η φόρμα σύνδεσης να μην αποκαλύπτει ποιοι λογαριασμοί υπάρχουν."
+
+#: includes/class-settings.php:155
+msgid "Send security headers"
+msgstr "Αποστολή security headers"
+
+#: includes/class-settings.php:156
+msgid "Adds X-Content-Type-Options: nosniff, X-Frame-Options: SAMEORIGIN and Referrer-Policy: strict-origin-when-cross-origin to front-end responses."
+msgstr "Προσθέτει X-Content-Type-Options: nosniff, X-Frame-Options: SAMEORIGIN και Referrer-Policy: strict-origin-when-cross-origin στις απαντήσεις του front-end."
+
+#: includes/class-settings.php:159
+msgid "Disable application passwords"
+msgstr "Απενεργοποίηση application passwords"
+
+#: includes/class-settings.php:160
+msgid "Turns off application passwords for all users. Leave this off if external services authenticate with them."
+msgstr "Κλείνει τα application passwords για όλους τους χρήστες. Αφήστε το ανενεργό αν εξωτερικές υπηρεσίες συνδέονται με αυτά."
+
+#: includes/class-settings.php:163
+msgid "Block PHP execution in uploads (Apache)"
+msgstr "Αποκλεισμός εκτέλεσης PHP στα uploads (Apache)"
+
+#: includes/class-settings.php:164
+msgid "Writes rules to wp-content/uploads/.htaccess that deny access to PHP files. The rules are removed when this option or the plugin is turned off."
+msgstr "Γράφει κανόνες στο wp-content/uploads/.htaccess που απαγορεύουν την πρόσβαση σε αρχεία PHP. Οι κανόνες αφαιρούνται όταν απενεργοποιηθεί αυτή η επιλογή ή το πρόσθετο."
+
+#: includes/class-settings.php:169
+msgid "Disable directory listing and protect sensitive files (Apache)"
+msgstr "Απενεργοποίηση λίστας καταλόγων και προστασία ευαίσθητων αρχείων (Apache)"
+
+#: includes/class-settings.php:170
+msgid "Writes rules to the root .htaccess: Options -Indexes and denied access to wp-config.php, readme.html and license.txt. The site is checked after saving and the rules are reverted if the server returns an error."
+msgstr "Γράφει κανόνες στο ριζικό .htaccess: Options -Indexes και απαγόρευση πρόσβασης σε wp-config.php, readme.html και license.txt. Μετά την αποθήκευση το site ελέγχεται και οι κανόνες αναιρούνται αν ο server επιστρέψει σφάλμα."
+
+#: includes/class-switches.php:68
+msgid "XML-RPC is disabled on this site."
+msgstr "Το XML-RPC είναι απενεργοποιημένο σε αυτό το site."
+
+#: includes/class-switches.php:161
+msgid "The username or password you entered is not correct."
+msgstr "Το όνομα χρήστη ή ο κωδικός που εισαγάγατε δεν είναι σωστά."
+
+#: includes/class-switches.php:165
+msgid "Error:"
+msgstr "Σφάλμα:"
+
+#: includes/class-updater.php:78
+msgid "The update package could not be renamed."
+msgstr "Το πακέτο ενημέρωσης δεν ήταν δυνατό να μετονομαστεί."
